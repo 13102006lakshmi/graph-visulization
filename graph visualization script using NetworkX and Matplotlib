@@ -1,0 +1,29 @@
+import networkx as nx
+import matplotlib.pyplot as plt
+
+# Create a graph
+G = nx.Graph()
+
+# Add nodes
+G.add_nodes_from(["A", "B", "C", "D", "E"])
+
+# Add edges
+G.add_edges_from([
+    ("A", "B"),
+    ("A", "C"),
+    ("B", "D"),
+    ("C", "D"),
+    ("D", "E")
+])
+
+# Draw the graph
+nx.draw(
+    G,
+    with_labels=True,
+    node_size=2000,
+    font_size=15
+)
+
+# Show graph
+plt.title("Graph Visualization")
+plt.show()
